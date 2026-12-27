@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "codes.reason.oldrecipebookbinds.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractRecipeBookScreenMixin",
+    "KeyboardHandlerMixin",
+    "RecipeBookToggleButtonMixin",
+    "SlotFocusMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

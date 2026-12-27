@@ -1,0 +1,26 @@
+name: release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: microsoft
+          java-version: 25
+      - name: build
+        run: ./gradlew build
+      - name: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v$VERSION" build/libs/*.jar --target "$GITHUB_SHA" --generate-notes
