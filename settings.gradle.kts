@@ -6,4 +6,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = "old-recipe-book-binds"
+rootProject.name = "OldRecipeBookBinds"

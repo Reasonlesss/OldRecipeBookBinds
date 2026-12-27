@@ -28,5 +28,6 @@ tasks.processResources {
 }
 
 tasks.jar {
+    archiveVersion = "v$version"
     from("LICENSE")
 }
