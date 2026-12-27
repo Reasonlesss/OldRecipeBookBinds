@@ -23,4 +23,4 @@ jobs:
       - name: release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "OldRecipeBookBinds v$VERSION" build/libs/*.jar --target "$GITHUB_SHA" --generate-notes
+        run: gh release create "v$VERSION" build/libs/*.jar --title "OldRecipeBookBinds v$VERSION" --target "$GITHUB_SHA" --generate-notes
