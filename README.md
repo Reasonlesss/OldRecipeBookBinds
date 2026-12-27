@@ -11,8 +11,5 @@ it does a few different things:
 ## downloading
 check github releases (on the right side of this repository). I will not post this mod anywhere else.
 
-## ai disclosure
-llms were used in this project code was reviewed, cleaned up and partly rewritten for clarity by human.
-
 ## license
 [MIT](LICENSE)
